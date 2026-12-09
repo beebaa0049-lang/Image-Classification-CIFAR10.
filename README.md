@@ -17,8 +17,8 @@ The model uses a Convolutional Neural Network (CNN) with the following layers:
 - **Dense Layers:** For final classification.
 - **Softmax Activation:** To output probabilities for each class.
 ## 📈 Performance
-- **Accuracy:** 83%
-- **Loss:** 12%
+- **Accuracy:** 67%
+- **Loss:** 0.9
 - **Evaluation Metrics:** Precision, Recall, and F1-Score are calculated using a Confusion Matrix.
 ## 🚀 How to Run
 1. Clone this repository.
