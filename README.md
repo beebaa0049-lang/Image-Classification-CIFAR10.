@@ -1,4 +1,6 @@
 # Image Classification using CNN (CIFAR-10)
+### Live App: https://image-classification-cifar10-chutrktccghwjrkqnfomtd.streamlit.app/
+
 ## 📌 Project Overview
 This project is developed as part of the EncoderX Internship. The goal is to build a Convolutional Neural Network (CNN) capable of classifying images into 10 different categories using the CIFAR-10 dataset.
 ## 🛠️ Tools & Technologies
